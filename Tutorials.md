@@ -4,7 +4,7 @@
 - [Create and update a progress bar](#2-Create-and-update-a-progress-bar)
 
 ## 1. Installation
-- Go to github, and copy/paste (or download) [EzProgressBar.py](https://github.com/N3ROO/EzAPI/blob/master/EzProgressBar/EzProgressBar.py). Then, do the same thing for [requirements.txt](https://github.com/N3ROO/EzAPI/blob/master/EzProgressBar/requirements.txt).
+- Go to github, and copy/paste (or download) [EzProgressBar.py from the release page](https://github.com/ez-apis/ez-progress-bar/releases). Then, do the same thing for requirements.txt.
 
 - Open a terminal in the folder where is located requirements.txt, and type:
 ```shell
@@ -18,7 +18,7 @@ from EzProgressBar import EzProgressBar
 
 ## 2. Create and update a progress bar
 
-![EzProgressBar_Preview](https://github.com/N3ROO/EzAPI/raw/master/EzProgressBar/images/EzProgressBar_preview1.PNG)
+![EzProgressBar_Preview](https://github.com/ez-apis/ez-progress-bar/raw/master/git/EzProgressBar_preview1.PNG)
 
 - Create the window
 ```python
